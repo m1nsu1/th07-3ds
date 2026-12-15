@@ -1,9 +1,11 @@
 # th07-3ds
 
+I use AI for translation. Sorry for my poor English!
+
 Nintendo 3DS port of Touhou 7, based on the portable TH07 decompilation
 (th07-portable) with the TH06 3DS port as a rendering reference. The renderer
 was replaced with a Citro3D backend for the PICA200.
-
+It runs fine on the New 3DS, but it might be a bit iffy on the old 3DS.
 This project does not include any game data. You must own the original game.
 
 ## Building
@@ -87,6 +89,7 @@ Known limitations:
 ## Credits
 
 - ZUN / Team Shanghai Alice for the original game
-- th07-portable (portable TH07 decompilation)
-- Faveing2's th06-3ds-native (3DS rendering reference)
+- th07-portable (portable TH07 decompilation) https://github.com/some100/th07
+- Faveing2's th06-3ds-native (3DS rendering reference)  https://github.com/Faveing2/th06-3ds-native
 - devkitPro, libctru, Citro3D, SDL
+thank you!
