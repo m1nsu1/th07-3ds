@@ -44,8 +44,7 @@ sdmc
      |- score.dat       (optional, to keep existing scores)
 ```
 
-`th07_0100b.ver` is stored inside `th07.dat`, so it does not need to be
-copied separately. `thbgm.dat` can be omitted, in which case the game uses
+ `thbgm.dat` can be omitted, in which case the game uses
 MIDI mode (currently silent on the 3DS).
 
 The game also looks in `sdmc:/3ds/th07/` if the first folder does not exist,
